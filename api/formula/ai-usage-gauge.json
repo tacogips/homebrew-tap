@@ -48,20 +48,20 @@
   "requirements": [],
   "revision": 0,
   "ruby_source_checksum": {
-    "sha256": "ee55459c60e977b2f5d9a5bb9646daef905af036fc3f7d26914cb2fdb038a126"
+    "sha256": "9266d40af34a07545b224dd55a7aa674cad1bcce33dd750f3c69ead30cbd5ef4"
   },
   "ruby_source_path": "Formula/ai-usage-gauge.rb",
   "service": null,
   "skip_livecheck": false,
   "tap": "tacogips/tap",
-  "tap_git_head": "76f3e16d5ebb75cb3ad4155e0c92615b430c4cf4",
+  "tap_git_head": "9548b327536b083d70f60b03cd5658ce178af2f4",
   "test_dependencies": [],
   "urls": {
     "stable": {
-      "checksum": "2eb94900e8406d213aaa6a8136c0c1ca298593e0b137d73fb10e173a9d084923",
+      "checksum": "d08be17496f40bda587c77ab9e991fac7ddd586f2455d5b84721e4599e548d19",
       "revision": null,
       "tag": null,
-      "url": "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.6.1/ai-usage-gauge-0.6.1-darwin-arm64.tar.gz",
+      "url": "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.6.2/ai-usage-gauge-0.6.2-darwin-arm64.tar.gz",
       "using": null
     }
   },
@@ -72,6 +72,6 @@
   "versions": {
     "bottle": false,
     "head": null,
-    "stable": "0.6.1"
+    "stable": "0.6.2"
   }
 }

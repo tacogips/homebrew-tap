@@ -61,10 +61,10 @@
   "pinned_version": null,
   "rename": [],
   "ruby_source_checksum": {
-    "sha256": "7f54240b5edcff99fbfd9116caf2a8ce5b5d65247b01815136d212ae0dd3b659"
+    "sha256": "7258c71557997c0ae1b16231e1adb10a3c44816f34768ee2dee7d077f667f56f"
   },
   "ruby_source_path": "Casks/ai-usage-gauge.rb",
-  "sha256": "da67aae901a463cb8f0e6c460543388342a4206ff6c7d43bbebaa97332bfe125",
+  "sha256": "6c8e493818a5f6537d6584b520c685ae02ce65d5cf99992b4a8259bd8147475a",
   "skip_livecheck": false,
   "supported_platforms": [
     "golden_gate",
@@ -77,34 +77,34 @@
     "arm64_sonoma"
   ],
   "tap": "tacogips/tap",
-  "tap_git_head": "76f3e16d5ebb75cb3ad4155e0c92615b430c4cf4",
+  "tap_git_head": "9548b327536b083d70f60b03cd5658ce178af2f4",
   "token": "ai-usage-gauge",
-  "url": "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.6.1/ai-usage-gauge-0.6.1-darwin-arm64.dmg",
+  "url": "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.6.2/ai-usage-gauge-0.6.2-darwin-arm64.dmg",
   "url_specs": {},
   "variations": {
     "arm64_linux": {
       "sha256": null
     },
     "golden_gate": {
-      "sha256": "4b87739109cee73622ec7cf40f875dac6256db112c7477dccd106bb611e726a4",
-      "url": "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.6.1/ai-usage-gauge-0.6.1-darwin-x64.dmg"
+      "sha256": "7fd27cf804df536c8f529f07de06a8af14842ba10b06331e8f2886bb72ac4d61",
+      "url": "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.6.2/ai-usage-gauge-0.6.2-darwin-x64.dmg"
     },
     "sequoia": {
-      "sha256": "4b87739109cee73622ec7cf40f875dac6256db112c7477dccd106bb611e726a4",
-      "url": "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.6.1/ai-usage-gauge-0.6.1-darwin-x64.dmg"
+      "sha256": "7fd27cf804df536c8f529f07de06a8af14842ba10b06331e8f2886bb72ac4d61",
+      "url": "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.6.2/ai-usage-gauge-0.6.2-darwin-x64.dmg"
     },
     "sonoma": {
-      "sha256": "4b87739109cee73622ec7cf40f875dac6256db112c7477dccd106bb611e726a4",
-      "url": "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.6.1/ai-usage-gauge-0.6.1-darwin-x64.dmg"
+      "sha256": "7fd27cf804df536c8f529f07de06a8af14842ba10b06331e8f2886bb72ac4d61",
+      "url": "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.6.2/ai-usage-gauge-0.6.2-darwin-x64.dmg"
     },
     "tahoe": {
-      "sha256": "4b87739109cee73622ec7cf40f875dac6256db112c7477dccd106bb611e726a4",
-      "url": "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.6.1/ai-usage-gauge-0.6.1-darwin-x64.dmg"
+      "sha256": "7fd27cf804df536c8f529f07de06a8af14842ba10b06331e8f2886bb72ac4d61",
+      "url": "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.6.2/ai-usage-gauge-0.6.2-darwin-x64.dmg"
     },
     "x86_64_linux": {
       "sha256": null,
-      "url": "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.6.1/ai-usage-gauge-0.6.1-darwin-x64.dmg"
+      "url": "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.6.2/ai-usage-gauge-0.6.2-darwin-x64.dmg"
     }
   },
-  "version": "0.6.1"
+  "version": "0.6.2"
 }
