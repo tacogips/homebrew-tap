@@ -79,7 +79,7 @@
     "arm64_sonoma"
   ],
   "tap": "tacogips/tap",
-  "tap_git_head": "9548b327536b083d70f60b03cd5658ce178af2f4",
+  "tap_git_head": "090d6929192016882705d46d8a30ecc9cfc72e59",
   "token": "stria",
   "url": "https://github.com/tacogips/stria/releases/download/v0.1.1/stria-0.1.1-darwin-arm64.dmg",
   "url_specs": {},

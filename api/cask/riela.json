@@ -72,7 +72,7 @@
     "arm64_sonoma"
   ],
   "tap": "tacogips/tap",
-  "tap_git_head": "9548b327536b083d70f60b03cd5658ce178af2f4",
+  "tap_git_head": "090d6929192016882705d46d8a30ecc9cfc72e59",
   "token": "riela",
   "url": "https://github.com/tacogips/riela/releases/download/v0.3.13/riela-0.3.13-darwin-arm64.dmg",
   "url_specs": {},
