@@ -10,21 +10,21 @@ class AiUsageGauge < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.8.0/ai-usage-gauge-0.8.0-darwin-arm64.tar.gz"
-      sha256 "5094426e0c9ce7b5916bf6b7d1a0f3ed532e0eb690298ef2ecc20f661e1e4caf"
+      url "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.9.0/ai-usage-gauge-0.9.0-darwin-arm64.tar.gz"
+      sha256 "28bd99d69c44d2de978940146def30aba96c389cc6ec8bfe9e2ccd6619283393"
     else
-      url "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.8.0/ai-usage-gauge-0.8.0-darwin-x64.tar.gz"
-      sha256 "88610a95c94b51e9291b28be60846826e2c9882c76d04ebe9b71ef3f18ce8afa"
+      url "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.9.0/ai-usage-gauge-0.9.0-darwin-x64.tar.gz"
+      sha256 "302ec8b09c7d760db25a787fd73937262754324cd8c3e9dce3d02cba51308590"
     end
   end
 
   def install
     bin.install "bin/ai-usage-gauge"
     bin.install "bin/ai-usage-gauge-app"
-    share.install "share/ai-usage-gauge"
+    share.install "share/ai-usage-gauge" if File.directory?("share/ai-usage-gauge")
   end
 
   test do
-    assert_match "0.8.0", shell_output("#{bin}/ai-usage-gauge --version")
+    assert_match "0.9.0", shell_output("#{bin}/ai-usage-gauge --version")
   end
 end
