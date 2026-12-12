@@ -1,11 +1,11 @@
 cask "ai-usage-gauge" do
   arch arm: "darwin-arm64", intel: "darwin-x64"
 
-  version "0.9.0"
-  sha256 arm:   "14c79485d3f714acb4fd59243c8ae36cacc36647ab2a1d334e1a1edaa0235c5c",
-         intel: "29bbce8c1f64928f72ccab0e937ce31fd5963ca3cf75a883c05247ba3b23aaa8"
+  version "0.9.1"
+  sha256 arm:   "f34e6cdaf7344987cb2715fc23bc661ad2620508c7bef68ab6a04bac6ae417e4",
+         intel: "836597ffc26ab249605909772a0c00fa38c64b77deef562d44b937001bb6e157"
 
-  url "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.9.0/ai-usage-gauge-#{version}-#{arch}.dmg"
+  url "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.9.1/ai-usage-gauge-#{version}-#{arch}.dmg"
   name "AI Usage Gauge"
   desc "Menu bar gauge for Claude Code, Codex, and Antigravity subscription limits, credits, and costs"
   homepage "https://github.com/tacogips/ai-usage-gauge"
