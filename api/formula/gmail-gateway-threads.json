@@ -52,7 +52,7 @@
   "service": null,
   "skip_livecheck": false,
   "tap": "tacogips/tap",
-  "tap_git_head": "c71809840be633c839cb015f756ec3b9cd481f07",
+  "tap_git_head": "fa190ce960c0e8b670db796eb66b5ba5dfff8d46",
   "test_dependencies": [],
   "urls": {
     "stable": {

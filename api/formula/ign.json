@@ -46,20 +46,20 @@
   "requirements": [],
   "revision": 0,
   "ruby_source_checksum": {
-    "sha256": "aa0f0bda7bdc4ef849754276a672cae6091a29d91b8aefd9f229b0182b24cdd6"
+    "sha256": "3c5c9ff0a131daf772d91bb0e316bc0ee59ede9701eda1f2b13aa1ed38682365"
   },
   "ruby_source_path": "Formula/ign.rb",
   "service": null,
   "skip_livecheck": false,
   "tap": "tacogips/tap",
-  "tap_git_head": "c71809840be633c839cb015f756ec3b9cd481f07",
+  "tap_git_head": "fa190ce960c0e8b670db796eb66b5ba5dfff8d46",
   "test_dependencies": [],
   "urls": {
     "stable": {
-      "checksum": "293eeded2fe73b85cb4a45e3452eb54fc460cac99d90cfe3a18228956ca8f46f",
+      "checksum": "48c4f30f89c891ba67a9e769b14ad044d983a84bfa29f89b2419fa0468a7dea9",
       "revision": null,
       "tag": null,
-      "url": "https://github.com/tacogips/ign/releases/download/v0.1.25/ign-0.1.25-darwin-arm64.tar.gz",
+      "url": "https://github.com/tacogips/ign/releases/download/v0.1.26/ign-0.1.26-darwin-arm64.tar.gz",
       "using": null
     }
   },
@@ -70,6 +70,6 @@
   "versions": {
     "bottle": false,
     "head": null,
-    "stable": "0.1.25"
+    "stable": "0.1.26"
   }
 }
