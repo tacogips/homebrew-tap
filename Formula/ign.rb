@@ -1,7 +1,7 @@
 class Ign < Formula
   desc "Template-based code generation CLI tool"
   homepage "https://github.com/tacogips/ign"
-  version "0.1.25"
+  version "0.1.26"
   license "MIT"
 
   livecheck do
@@ -11,21 +11,21 @@ class Ign < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/tacogips/ign/releases/download/v0.1.25/ign-0.1.25-darwin-arm64.tar.gz"
-      sha256 "293eeded2fe73b85cb4a45e3452eb54fc460cac99d90cfe3a18228956ca8f46f"
+      url "https://github.com/tacogips/ign/releases/download/v0.1.26/ign-0.1.26-darwin-arm64.tar.gz"
+      sha256 "48c4f30f89c891ba67a9e769b14ad044d983a84bfa29f89b2419fa0468a7dea9"
     else
-      url "https://github.com/tacogips/ign/releases/download/v0.1.25/ign-0.1.25-darwin-x64.tar.gz"
-      sha256 "2aebf78f160bd991b21e26b99036dcbde1195bfeb57774b56f35925914c5f983"
+      url "https://github.com/tacogips/ign/releases/download/v0.1.26/ign-0.1.26-darwin-x64.tar.gz"
+      sha256 "e578aeaea39f3d8509f6b1540a505bc00275b04fb1bdadff087236f11f164320"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/tacogips/ign/releases/download/v0.1.25/ign-0.1.25-linux-arm64.tar.gz"
-      sha256 "161416b01af84d2499b375824ff0ff4506d4c5b1f3d1e8524bf2230a11453154"
+      url "https://github.com/tacogips/ign/releases/download/v0.1.26/ign-0.1.26-linux-arm64.tar.gz"
+      sha256 "72db8e06ec654d70ac60dfa69341466d2444a430fee9ed787847e9e220b918b2"
     else
-      url "https://github.com/tacogips/ign/releases/download/v0.1.25/ign-0.1.25-linux-x64.tar.gz"
-      sha256 "2b9fd1e6b405b3f9f137b0c240d650baae4b18baa7907131dac9ef51b07efc0f"
+      url "https://github.com/tacogips/ign/releases/download/v0.1.26/ign-0.1.26-linux-x64.tar.gz"
+      sha256 "45528ee9475a48a0fd775b8c2432ed71856f59e414e47f6a24c33f6302f4a268"
     end
   end
 
