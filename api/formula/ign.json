@@ -46,13 +46,13 @@
   "requirements": [],
   "revision": 0,
   "ruby_source_checksum": {
-    "sha256": "3c5c9ff0a131daf772d91bb0e316bc0ee59ede9701eda1f2b13aa1ed38682365"
+    "sha256": "0c198e5855a659d324adc991a2616c61d6bea065ef57654b884f094082794127"
   },
   "ruby_source_path": "Formula/ign.rb",
   "service": null,
   "skip_livecheck": false,
   "tap": "tacogips/tap",
-  "tap_git_head": "fa190ce960c0e8b670db796eb66b5ba5dfff8d46",
+  "tap_git_head": "47687dcb19978a6c2cabcd98f2910e87e5629ed3",
   "test_dependencies": [],
   "urls": {
     "stable": {

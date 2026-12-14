@@ -68,7 +68,7 @@
     "arm64_sonoma"
   ],
   "tap": "tacogips/tap",
-  "tap_git_head": "fa190ce960c0e8b670db796eb66b5ba5dfff8d46",
+  "tap_git_head": "47687dcb19978a6c2cabcd98f2910e87e5629ed3",
   "token": "your-body",
   "url": "https://api.github.com/repos/tacogips/your-body/releases/assets/451688848?filename=YourBody_0.1.0_aarch64.dmg",
   "url_specs": {
