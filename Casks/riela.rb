@@ -1,10 +1,10 @@
 cask "riela" do
   arch arm: "darwin-arm64"
 
-  version "0.3.14"
-  sha256 "f7009d3aee232bee90bf94c9b7930da6fdfd150942935c248b186f4f776f2d94"
+  version "0.3.15"
+  sha256 "0ae15b6b44ce4ee0df35c7d0af5d23491c50306678ce6c07e896a4e18c00a2de"
 
-  url "https://github.com/tacogips/riela/releases/download/v0.3.14/riela-#{version}-#{arch}.dmg"
+  url "https://github.com/tacogips/riela/releases/download/v0.3.15/riela-#{version}-#{arch}.dmg"
   name "riela"
   desc "Swift-native workflow runtime with a menu bar app and CLI"
   homepage "https://github.com/tacogips/riela"
