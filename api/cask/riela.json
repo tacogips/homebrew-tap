@@ -56,10 +56,10 @@
   "pinned_version": null,
   "rename": [],
   "ruby_source_checksum": {
-    "sha256": "e11f0fdec569273f7068c44fa924a8cb265602b93a7490d6c504e7cea4fcbb0b"
+    "sha256": "11fac2c5e14593421a8a4500401d407aa41b1227bcf1ebb86c1fe5c19ff81eb1"
   },
   "ruby_source_path": "Casks/riela.rb",
-  "sha256": "f7009d3aee232bee90bf94c9b7930da6fdfd150942935c248b186f4f776f2d94",
+  "sha256": "0ae15b6b44ce4ee0df35c7d0af5d23491c50306678ce6c07e896a4e18c00a2de",
   "skip_livecheck": false,
   "supported_platforms": [
     "golden_gate",
@@ -72,26 +72,26 @@
     "arm64_sonoma"
   ],
   "tap": "tacogips/tap",
-  "tap_git_head": "f0b1dfb195ac0751c751b99a9e9fb40270681bf1",
+  "tap_git_head": "587d3aa900d55e36331eb8b89684f3fedab77720",
   "token": "riela",
-  "url": "https://github.com/tacogips/riela/releases/download/v0.3.14/riela-0.3.14-darwin-arm64.dmg",
+  "url": "https://github.com/tacogips/riela/releases/download/v0.3.15/riela-0.3.15-darwin-arm64.dmg",
   "url_specs": {},
   "variations": {
     "golden_gate": {
-      "url": "https://github.com/tacogips/riela/releases/download/v0.3.14/riela-0.3.14-.dmg"
+      "url": "https://github.com/tacogips/riela/releases/download/v0.3.15/riela-0.3.15-.dmg"
     },
     "sequoia": {
-      "url": "https://github.com/tacogips/riela/releases/download/v0.3.14/riela-0.3.14-.dmg"
+      "url": "https://github.com/tacogips/riela/releases/download/v0.3.15/riela-0.3.15-.dmg"
     },
     "sonoma": {
-      "url": "https://github.com/tacogips/riela/releases/download/v0.3.14/riela-0.3.14-.dmg"
+      "url": "https://github.com/tacogips/riela/releases/download/v0.3.15/riela-0.3.15-.dmg"
     },
     "tahoe": {
-      "url": "https://github.com/tacogips/riela/releases/download/v0.3.14/riela-0.3.14-.dmg"
+      "url": "https://github.com/tacogips/riela/releases/download/v0.3.15/riela-0.3.15-.dmg"
     },
     "x86_64_linux": {
-      "url": "https://github.com/tacogips/riela/releases/download/v0.3.14/riela-0.3.14-.dmg"
+      "url": "https://github.com/tacogips/riela/releases/download/v0.3.15/riela-0.3.15-.dmg"
     }
   },
-  "version": "0.3.14"
+  "version": "0.3.15"
 }

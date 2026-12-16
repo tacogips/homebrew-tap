@@ -72,7 +72,7 @@
     "arm64_big_sur"
   ],
   "tap": "tacogips/tap",
-  "tap_git_head": "f0b1dfb195ac0751c751b99a9e9fb40270681bf1",
+  "tap_git_head": "587d3aa900d55e36331eb8b89684f3fedab77720",
   "token": "kaiba",
   "url": "https://github.com/tacogips/kaiba/releases/download/v0.1.19/kaiba-0.1.19-darwin-arm64.dmg",
   "url_specs": {},
