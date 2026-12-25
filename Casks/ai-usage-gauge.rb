@@ -1,9 +1,9 @@
 cask "ai-usage-gauge" do
   arch arm: "darwin-arm64", intel: "darwin-x64"
 
-  version "0.10.0"
-  sha256 arm:   "1c0ad04a83dfe7aad0e2638649286b1599ee8583b14b57b7fa57c254f257a98a",
-         intel: "96fd489734552edb7e2e9214dfa4e0be03e173e008c0d8ac0fbc13a6f5ecb0bb"
+  version "0.10.1"
+  sha256 arm:   "26c300efca10bcfefaf1eb7a5255d9e58a3702b88a1bd7c9af1d13e0a811175b",
+         intel: "32e35c2a8ccf4faba9f20fa599a295e986b075b940dfa084e66afee9c098b131"
 
   url "https://github.com/tacogips/ai-usage-gauge/releases/download/v#{version}/ai-usage-gauge-#{version}-#{arch}.dmg"
   name "AI Usage Gauge"
