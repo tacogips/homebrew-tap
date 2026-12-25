@@ -1,11 +1,11 @@
 cask "ai-usage-gauge" do
   arch arm: "darwin-arm64", intel: "darwin-x64"
 
-  version "0.9.3"
-  sha256 arm:   "c358e9fcfa9357949ec33bed0f8b5b503dc2f8c76f7115d0b172bceb13820cdf",
-         intel: "683eefe35ffa3ede2c86964bf6cbade0e843c68fedc49d07c4fd0358980a062a"
+  version "0.10.0"
+  sha256 arm:   "1c0ad04a83dfe7aad0e2638649286b1599ee8583b14b57b7fa57c254f257a98a",
+         intel: "96fd489734552edb7e2e9214dfa4e0be03e173e008c0d8ac0fbc13a6f5ecb0bb"
 
-  url "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.9.3/ai-usage-gauge-#{version}-#{arch}.dmg"
+  url "https://github.com/tacogips/ai-usage-gauge/releases/download/v#{version}/ai-usage-gauge-#{version}-#{arch}.dmg"
   name "AI Usage Gauge"
   desc "Menu bar gauge for Claude Code, Codex, and Antigravity subscription limits, credits, and costs"
   homepage "https://github.com/tacogips/ai-usage-gauge"
@@ -18,12 +18,12 @@ cask "ai-usage-gauge" do
   depends_on macos: :sonoma
 
   app "AIUsageGauge.app"
-  binary "#{appdir}/AIUsageGauge.app/Contents/MacOS/ai-usage-gauge", target: "ai-usage-gauge"
+  binary "#{appdir}/AIUsageGauge.app/Contents/MacOS/ai-usage-gauge-app", target: "ai-usage-gauge"
 
   caveats do
     <<~EOS
       The app and native dashboard are signed and notarized with Apple Developer ID.
-      Local usage is computed natively in Rust without requiring a local ccusage CLI.
+      Local usage is computed natively in Odin without requiring a local ccusage CLI.
     EOS
   end
 end
