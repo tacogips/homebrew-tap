@@ -8,7 +8,7 @@
     },
     {
       "binary": [
-        "/Applications/AIUsageGauge.app/Contents/MacOS/ai-usage-gauge",
+        "/Applications/AIUsageGauge.app/Contents/MacOS/ai-usage-gauge-app",
         {
           "target": "ai-usage-gauge"
         }
@@ -20,11 +20,17 @@
   "autobump": true,
   "bundle_short_version": null,
   "bundle_version": null,
-  "caveats": "The app and native dashboard are signed and notarized with Apple Developer ID.\nLocal usage is computed natively in Rust without requiring a local ccusage CLI.\n",
+  "caveats": "The app and native dashboard are signed and notarized with Apple Developer ID.\nLocal usage is computed natively in Odin without requiring a local ccusage CLI.\n",
   "caveats_rosetta": null,
   "conflicts_with": null,
   "container": null,
   "depends_on": {
+    "arch": [
+      {
+        "bits": 64,
+        "type": "arm"
+      }
+    ],
     "macos": {
       ">=": [
         "14"
@@ -61,50 +67,22 @@
   "pinned_version": null,
   "rename": [],
   "ruby_source_checksum": {
-    "sha256": "6517517ba2eac950e2bb43bde3672ab5d4f55629cd134d46a2c0cf2e85313f1c"
+    "sha256": "cfa524a68c96142166d1d6168e1bfa0766f4c8a48e8ad3bf6c1addaa79884fb6"
   },
   "ruby_source_path": "Casks/ai-usage-gauge.rb",
-  "sha256": "c358e9fcfa9357949ec33bed0f8b5b503dc2f8c76f7115d0b172bceb13820cdf",
+  "sha256": "37f215bbe27090c6acf4b37ad6379aeb95ca2210320923781d5da2b8999888ae",
   "skip_livecheck": false,
   "supported_platforms": [
-    "golden_gate",
     "arm64_golden_gate",
-    "tahoe",
     "arm64_tahoe",
-    "sequoia",
     "arm64_sequoia",
-    "sonoma",
     "arm64_sonoma"
   ],
   "tap": "tacogips/tap",
-  "tap_git_head": "545a835d6145f180df53727f43546f273ddc8a5e",
+  "tap_git_head": "5ea34328cc4fcc1aec345c6aa96811f06c0a519f",
   "token": "ai-usage-gauge",
-  "url": "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.9.3/ai-usage-gauge-0.9.3-darwin-arm64.dmg",
+  "url": "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.10.2/ai-usage-gauge-0.10.2-darwin-arm64.dmg",
   "url_specs": {},
-  "variations": {
-    "arm64_linux": {
-      "sha256": null
-    },
-    "golden_gate": {
-      "sha256": "683eefe35ffa3ede2c86964bf6cbade0e843c68fedc49d07c4fd0358980a062a",
-      "url": "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.9.3/ai-usage-gauge-0.9.3-darwin-x64.dmg"
-    },
-    "sequoia": {
-      "sha256": "683eefe35ffa3ede2c86964bf6cbade0e843c68fedc49d07c4fd0358980a062a",
-      "url": "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.9.3/ai-usage-gauge-0.9.3-darwin-x64.dmg"
-    },
-    "sonoma": {
-      "sha256": "683eefe35ffa3ede2c86964bf6cbade0e843c68fedc49d07c4fd0358980a062a",
-      "url": "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.9.3/ai-usage-gauge-0.9.3-darwin-x64.dmg"
-    },
-    "tahoe": {
-      "sha256": "683eefe35ffa3ede2c86964bf6cbade0e843c68fedc49d07c4fd0358980a062a",
-      "url": "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.9.3/ai-usage-gauge-0.9.3-darwin-x64.dmg"
-    },
-    "x86_64_linux": {
-      "sha256": null,
-      "url": "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.9.3/ai-usage-gauge-0.9.3-darwin-x64.dmg"
-    }
-  },
-  "version": "0.9.3"
+  "variations": {},
+  "version": "0.10.2"
 }
