@@ -89,7 +89,7 @@
     "arm64_monterey"
   ],
   "tap": "tacogips/tap",
-  "tap_git_head": "545a835d6145f180df53727f43546f273ddc8a5e",
+  "tap_git_head": "e6a79f70ef7188cc32e95dea1f0f720c3fe86faf",
   "token": "nodetto",
   "url": "https://github.com/tacogips/nodetto-app/releases/download/v0.10.5/Nodetto_0.10.5_aarch64.dmg",
   "url_specs": {},

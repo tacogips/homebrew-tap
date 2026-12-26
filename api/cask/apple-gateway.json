@@ -81,7 +81,7 @@
     "arm64_big_sur"
   ],
   "tap": "tacogips/tap",
-  "tap_git_head": "545a835d6145f180df53727f43546f273ddc8a5e",
+  "tap_git_head": "e6a79f70ef7188cc32e95dea1f0f720c3fe86faf",
   "token": "apple-gateway",
   "url": "https://github.com/tacogips/apple-gateway/releases/download/v0.1.18/apple-gateway-full-0.1.18-darwin-arm64.dmg",
   "url_specs": {},
