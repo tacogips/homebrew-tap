@@ -33,7 +33,7 @@
     ],
     "macos": {
       ">=": [
-        "14"
+        "26"
       ]
     }
   },
@@ -67,22 +67,20 @@
   "pinned_version": null,
   "rename": [],
   "ruby_source_checksum": {
-    "sha256": "cfa524a68c96142166d1d6168e1bfa0766f4c8a48e8ad3bf6c1addaa79884fb6"
+    "sha256": "a94f41a5859473a096d6e9fa38d62802e3ba6e1a9bb59c029f477180057c8148"
   },
   "ruby_source_path": "Casks/ai-usage-gauge.rb",
-  "sha256": "37f215bbe27090c6acf4b37ad6379aeb95ca2210320923781d5da2b8999888ae",
+  "sha256": "7e01714237502c192e36172ec9df22f47e6e06977dd0e09001045d056105dd6a",
   "skip_livecheck": false,
   "supported_platforms": [
     "arm64_golden_gate",
-    "arm64_tahoe",
-    "arm64_sequoia",
-    "arm64_sonoma"
+    "arm64_tahoe"
   ],
   "tap": "tacogips/tap",
-  "tap_git_head": "e6a79f70ef7188cc32e95dea1f0f720c3fe86faf",
+  "tap_git_head": "50090098eda10372b2f6c0e00bfa157eb8a323db",
   "token": "ai-usage-gauge",
-  "url": "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.10.2/ai-usage-gauge-0.10.2-darwin-arm64.dmg",
+  "url": "https://github.com/tacogips/ai-usage-gauge/releases/download/v0.11.1/ai-usage-gauge-0.11.1-darwin-arm64.dmg",
   "url_specs": {},
   "variations": {},
-  "version": "0.10.2"
+  "version": "0.11.1"
 }
