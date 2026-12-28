@@ -1,6 +1,6 @@
 cask "ai-usage-gauge" do
-  version "0.11.1"
-  sha256 "7e01714237502c192e36172ec9df22f47e6e06977dd0e09001045d056105dd6a"
+  version "0.11.2"
+  sha256 "c34cfe955a89f3d507ecc8e9341688655db261197c36c899018ddc17d9cd1a94"
 
   url "https://github.com/tacogips/ai-usage-gauge/releases/download/v#{version}/ai-usage-gauge-#{version}-darwin-arm64.dmg"
   name "AI Usage Gauge"
