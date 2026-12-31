@@ -86,19 +86,19 @@
   "pinned_version": null,
   "rename": [],
   "ruby_source_checksum": {
-    "sha256": "eef854785c5ed3bc19dd5d4332954a5ef485aa77a07610d68ce4f2d137bc07ea"
+    "sha256": "33c9929eb05ef2a5c32a44021e07158a7c6ad9f166ef3edfcde9052ae6b3631d"
   },
   "ruby_source_path": "Casks/konbu.rb",
-  "sha256": "6a751761e0d611518828e72dc4012ecb6153a0fb491cbe9d10405a894b513452",
+  "sha256": "d932ddb694fedb6c7b452a0a3f697e8cce1919135ae4e1645f527ab4e1514ca1",
   "skip_livecheck": false,
   "supported_platforms": [
     "arm64_golden_gate"
   ],
   "tap": "tacogips/tap",
-  "tap_git_head": "262ed9fed5de702b6dadbedd3d2fd62a11536123",
+  "tap_git_head": "615464740e8fcd7a57012145b3afc86f75799cdd",
   "token": "konbu",
-  "url": "https://github.com/tacogips/konbu/releases/download/v0.1.0/konbu-0.1.0-darwin-arm64.dmg",
+  "url": "https://github.com/tacogips/konbu/releases/download/v0.1.1/konbu-0.1.1-darwin-arm64.dmg",
   "url_specs": {},
   "variations": {},
-  "version": "0.1.0"
+  "version": "0.1.1"
 }
