@@ -17,6 +17,12 @@
       "target": "$HOME/Library/Input Methods/Konbu.app"
     },
     {
+      "binary": [
+        "$HOME/Library/Input Methods/Konbu.app/Contents/MacOS/konbu"
+      ],
+      "target": "/opt/homebrew/bin/konbu"
+    },
+    {
       "postflight_steps": [
         {
           "steps": [
@@ -41,7 +47,7 @@
   "autobump": true,
   "bundle_short_version": null,
   "bundle_version": null,
-  "caveats": "Add Konbu under System Settings > Keyboard > Text Input > Input Sources > Edit > + > Japanese.\nIf it is not listed, run this command, or log out and in once:\n  \"$HOME/Library/Input Methods/Konbu.app/Contents/MacOS/konbu\" --register\n\nThen choose a language model in Konbu's input menu: \u8a2d\u5b9a\u2026 > \u30e2\u30c7\u30eb.\nRemove Konbu from the input sources before you uninstall it.\n",
+  "caveats": "Finish the setup (starts Konbu, downloads the language model, shows the last step):\n  konbu setup\n\nmacOS asks once whether to open Konbu; the question can be behind other windows.\nIf Konbu is missing from the input menu, remove it with \"-\" and add it again with \"+\" under\nSystem Settings > Keyboard > Text Input > Input Sources > Edit.\nRestart an app that was open during the installation if typing does not work in it.\nRemove Konbu from the input sources before you uninstall it.\n",
   "caveats_rosetta": null,
   "conflicts_with": null,
   "container": null,
@@ -86,19 +92,19 @@
   "pinned_version": null,
   "rename": [],
   "ruby_source_checksum": {
-    "sha256": "33c9929eb05ef2a5c32a44021e07158a7c6ad9f166ef3edfcde9052ae6b3631d"
+    "sha256": "f7be3569285ebbc08056c6157af432214386c385f2d4dce93f150f0194a95368"
   },
   "ruby_source_path": "Casks/konbu.rb",
-  "sha256": "d932ddb694fedb6c7b452a0a3f697e8cce1919135ae4e1645f527ab4e1514ca1",
+  "sha256": "71db43326b5bbbe630b018513511d19073c6b4867bc79ab2d0eb13d570f9c80d",
   "skip_livecheck": false,
   "supported_platforms": [
     "arm64_golden_gate"
   ],
   "tap": "tacogips/tap",
-  "tap_git_head": "615464740e8fcd7a57012145b3afc86f75799cdd",
+  "tap_git_head": "473d6dd5f408a0c4c12b5f3000a1464690b9442f",
   "token": "konbu",
-  "url": "https://github.com/tacogips/konbu/releases/download/v0.1.1/konbu-0.1.1-darwin-arm64.dmg",
+  "url": "https://github.com/tacogips/konbu/releases/download/v0.1.2/konbu-0.1.2-darwin-arm64.dmg",
   "url_specs": {},
   "variations": {},
-  "version": "0.1.1"
+  "version": "0.1.2"
 }
