@@ -14,7 +14,7 @@
       "input_method": [
         "Konbu.app"
       ],
-      "target": "/Users/taco/Library/Input Methods/Konbu.app"
+      "target": "$HOME/Library/Input Methods/Konbu.app"
     },
     {
       "postflight_steps": [
@@ -95,7 +95,7 @@
     "arm64_golden_gate"
   ],
   "tap": "tacogips/tap",
-  "tap_git_head": "8c97b20dc7b8baa9be47c4df424ba75b1b1cf495",
+  "tap_git_head": "262ed9fed5de702b6dadbedd3d2fd62a11536123",
   "token": "konbu",
   "url": "https://github.com/tacogips/konbu/releases/download/v0.1.0/konbu-0.1.0-darwin-arm64.dmg",
   "url_specs": {},

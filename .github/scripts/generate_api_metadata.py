@@ -61,7 +61,9 @@ def brew_metadata(kind: str, token: str) -> dict[str, Any]:
         text=True,
         env=env,
     )
-    payload = json.loads(result.stdout)
+    # Targets such as ~/Library/Input Methods are expanded to the home of this machine.
+    home = json.dumps(str(pathlib.Path.home()))[1:-1]
+    payload = json.loads(result.stdout.replace(f"{home}/", "$HOME/"))
     collection = payload["formulae" if kind == "formula" else "casks"]
     if len(collection) != 1 or not isinstance(collection[0], dict):
         raise SystemExit(f"brew returned invalid {kind} metadata for {token}")
