@@ -1,6 +1,6 @@
 cask "konbu" do
-  version "0.1.2"
-  sha256 "71db43326b5bbbe630b018513511d19073c6b4867bc79ab2d0eb13d570f9c80d"
+  version "0.1.3"
+  sha256 "e999d337ffcb850f42eb712b271078e8ce9739542ffc37b6a7536057435b6b3b"
 
   url "https://github.com/tacogips/konbu/releases/download/v#{version}/konbu-#{version}-darwin-arm64.dmg"
   name "Konbu"
@@ -34,7 +34,7 @@ cask "konbu" do
     macOS asks once whether to open Konbu; the question can be behind other windows.
     If Konbu is missing from the input menu, remove it with "-" and add it again with "+" under
     System Settings > Keyboard > Text Input > Input Sources > Edit.
-    Restart an app that was open during the installation if typing does not work in it.
+    If typing does not work in an app that was open meanwhile, switch to ABC and back, or restart it.
     Remove Konbu from the input sources before you uninstall it.
   EOS
 end
