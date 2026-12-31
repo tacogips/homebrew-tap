@@ -1,0 +1,104 @@
+{
+  "artifacts": [
+    {
+      "uninstall": [
+        {
+          "signal": [
+            "TERM",
+            "dev.tacogips.inputmethod.konbu"
+          ]
+        }
+      ]
+    },
+    {
+      "input_method": [
+        "Konbu.app"
+      ],
+      "target": "/Users/taco/Library/Input Methods/Konbu.app"
+    },
+    {
+      "postflight_steps": [
+        {
+          "steps": [
+            {
+              "match": "full",
+              "name": "Input Methods/Konbu.app/Contents/MacOS/konbu$",
+              "type": "terminate_process"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "zap": [
+        {
+          "trash": "~/Library/Application Support/konbu"
+        }
+      ]
+    }
+  ],
+  "auto_updates": null,
+  "autobump": true,
+  "bundle_short_version": null,
+  "bundle_version": null,
+  "caveats": "Add Konbu under System Settings > Keyboard > Text Input > Input Sources > Edit > + > Japanese.\nIf it is not listed, run this command, or log out and in once:\n  \"$HOME/Library/Input Methods/Konbu.app/Contents/MacOS/konbu\" --register\n\nThen choose a language model in Konbu's input menu: \u8a2d\u5b9a\u2026 > \u30e2\u30c7\u30eb.\nRemove Konbu from the input sources before you uninstall it.\n",
+  "caveats_rosetta": null,
+  "conflicts_with": null,
+  "container": null,
+  "depends_on": {
+    "arch": [
+      {
+        "bits": 64,
+        "type": "arm"
+      }
+    ],
+    "macos": {
+      ">=": [
+        "27"
+      ]
+    }
+  },
+  "deprecate_args": null,
+  "deprecated": false,
+  "deprecation_date": null,
+  "deprecation_reason": null,
+  "deprecation_replacement_cask": null,
+  "deprecation_replacement_formula": null,
+  "desc": "Japanese input method that converts by context with a small local language model",
+  "disable_args": null,
+  "disable_date": null,
+  "disable_reason": null,
+  "disable_replacement_cask": null,
+  "disable_replacement_formula": null,
+  "disabled": false,
+  "full_token": "tacogips/tap/konbu",
+  "homepage": "https://github.com/tacogips/konbu",
+  "installed": null,
+  "installed_time": null,
+  "languages": [],
+  "name": [
+    "Konbu"
+  ],
+  "no_autobump_message": null,
+  "old_tokens": [],
+  "outdated": false,
+  "pinned": false,
+  "pinned_version": null,
+  "rename": [],
+  "ruby_source_checksum": {
+    "sha256": "eef854785c5ed3bc19dd5d4332954a5ef485aa77a07610d68ce4f2d137bc07ea"
+  },
+  "ruby_source_path": "Casks/konbu.rb",
+  "sha256": "6a751761e0d611518828e72dc4012ecb6153a0fb491cbe9d10405a894b513452",
+  "skip_livecheck": false,
+  "supported_platforms": [
+    "arm64_golden_gate"
+  ],
+  "tap": "tacogips/tap",
+  "tap_git_head": "8c97b20dc7b8baa9be47c4df424ba75b1b1cf495",
+  "token": "konbu",
+  "url": "https://github.com/tacogips/konbu/releases/download/v0.1.0/konbu-0.1.0-darwin-arm64.dmg",
+  "url_specs": {},
+  "variations": {},
+  "version": "0.1.0"
+}
