@@ -26,6 +26,7 @@ Metadata is regenerated automatically whenever a formula or cask changes.
 - `kaiba`
 - `riela`
 - `stria`
+- `konbu`
 
 ## Usage
 
@@ -46,4 +47,5 @@ brew install --cask nodetto
 brew install --cask kaiba
 brew install --cask riela
 brew install --cask stria
+brew install --cask konbu
 ```
