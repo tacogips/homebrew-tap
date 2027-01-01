@@ -1,6 +1,6 @@
 cask "konbu" do
-  version "0.1.5"
-  sha256 "141c83110c231895911a3dd49c0af3f7d9c51baef549304fdd5635154a5376ec"
+  version "0.1.6"
+  sha256 "faff31ab29443e3558b8d6111dcc024e434bdab3065828b718c30146a8bb5745"
 
   url "https://github.com/tacogips/konbu/releases/download/v#{version}/konbu-#{version}-darwin-arm64.dmg"
   name "Konbu"
